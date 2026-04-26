@@ -1,0 +1,71 @@
+Ejercicio 1:
++-------------------+
+|      Libro        |
++-------------------+
+| - nombre: str     |
+| - autor: str      |
+| - anio: int       |
++-------------------+
+| + mostrar()       |
++-------------------+
+
+
++------------------------+
+|      Biblioteca        |
++------------------------+
+| - nombre: str          |
+| - libros: List<Libro>  |
++------------------------+
+| + agregar_libro(l)     |
+| + buscar_libro(nombre) |
+| + mostrar()            |
+| + cantidad_libros()    |
++------------------------+
+
+
+Ejercicio 5:
++------------------------+
+|        Animal          |
++------------------------+
+| # nombre: str          |
+| # edad: int            |
+| # dueno: str           |
++------------------------+
+
+           ▲
+           |
+     +-----------+
+     |  Animal   |
+     +-----------+
+      /       \
+     /         \
++-----------+   +-----------+
+|   Perro   |   |   Gato    |
++-----------+   +-----------+
+| - requiereBozo: bool |
+| - ladraFuerte: bool |
++---------------------+
+| + mostrar()         |
++---------------------+
+
+                +----------------------+
+                | - cazaRatones: bool |
+                | - tomaLeche: bool   |
+                +----------------------+
+                | + mostrar()          |
+                +----------------------+
+
++-------------------------------+
+|    CentroVeterinario          |
++-------------------------------+
+| - nombre: str                 |
+| - perros: List<Perro>         |
+| - gatos: List<Gato>           |
++-------------------------------+
+| + agregar_perro(p)            |
+| + agregar_gato(g)             |
+| + ordenar_perros()            |
+| + ordenar_gatos()             |
+| + verificar_dueno(d)          |
+| + mostrar()                   |
++-------------------------------+
